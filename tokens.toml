@@ -1,0 +1,11 @@
+[[TOKENS]]
+issuer = "rLB6cTzzbUKZn1oQjHSxR3HxEc9z5cS421"
+currency = "THAX"
+name = "THAX"
+desc = "THAX is a fixed-supply community token on the XRP Ledger. 992,327,200 issued, issuer blackholed — no more can ever be minted. Holders steer the coin's future and use: a vote costs 100 THAX, and every vote is burned."
+icon = "https://raw.githubusercontent.com/IamEnergyGod/thax-tokenlist/main/thax-icon-512.png"
+
+[[TOKENS.URLS]]
+url = "https://muse.ai/s/thax-token-cf7b9x0b58xkxk/AAqNYZyD5kE7Sd5vvwXJMCfd8sykk3axhWzvxx2Z3Mk"
+type = "website"
+title = "THAX — Official Token Page"
